@@ -1,0 +1,15 @@
+Source_Field,Target_Field,Transformation
+Client_ID,Client_ID,Preserve source ID
+Client_Name,Client_Name,Trim whitespace
+Email,Email,Trim and lowercase
+Phone,Phone,Standardise phone format
+Status,Status,Map to target status
+Contact_ID,Contact_ID,Preserve source ID
+First_Name,First_Name,Trim whitespace
+Last_Name,Last_Name,Trim whitespace
+Matter_ID,Matter_ID,Preserve source ID
+Matter_Type,Matter_Type,Standardise text
+Open_Date,Open_Date,Convert to YYYY-MM-DD
+Transaction_ID,Transaction_ID,Preserve source ID
+Transaction_Date,Transaction_Date,Convert to YYYY-MM-DD
+Amount,Amount,Convert to numeric
