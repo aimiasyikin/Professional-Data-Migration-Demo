@@ -1,0 +1,8 @@
+Contact_ID,Client_ID,First_Name,Last_Name,Email,Phone
+CT001,C0001,Alicia,Tan,alicia.tan@alpha-demo.com,012-1112233
+CT002,C0002,Daniel,Lim,daniel.lim@blueoak-demo.com,013-2223344
+CT003,C0003,Sarah,Wong,,014-3334455
+CT004,C0004,Michael,Lee,michael.lee@northstar-demo.com,016-4445566
+CT005,C0005,Emily,Ng,emily.ng@silverline-demo.com,017-5556677
+CT006,C9999,James,Low,james.low@unknown-demo.com,018-6667788
+CT007,C0006,Anna,Chong,anna.chong@horizon-demo.com,019-7778899
