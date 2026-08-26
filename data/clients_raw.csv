@@ -1,0 +1,12 @@
+#2. `data/clients_raw.csv`
+
+```csv
+Client_ID,Client_Name,Email,Phone,Status
+C0001, Alpha Legal Services ,CONTACT@ALPHA-DEMO.COM,013-1112233,Active
+C0002,Blue Oak Consulting, contact@blueoak-demo.com ,03-77881234,ACTIVE
+C0003,Greenfield Partners,,012 555 8899,Inactive
+C0004,Northstar Holdings,northstar-demo.com,016-8887766,Active
+C0005,Silverline Group,contact@silverline-demo.com,011-22334455,Active
+C0005,Silverline Group,contact@silverline-demo.com,011-22334455,Active
+C0006, Horizon Advisory ,info@horizon-demo.com,,active
+C0007,Maple & Co,contact@maple-demo.com,03-77889911,Closed
